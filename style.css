@@ -5,34 +5,33 @@
 * {
     margin: 0px;
     padding: 0px;
-}
-
-body {
     font-family: Roboto, sans-serif;
 }
 
 button {
     background: #3882F6;    
-    border-radius: 8%;
+    border-radius: 10px;
     border: 1px solid #3882F6;
     color: white;
-    padding: 6px 24px;
+    padding: 8px 28px;
     font-weight: bold;
+    font-size: 18px;
 }
 
-.header,
-.hero 
+.container-hero,
+.container-info,
+.container-quote
 {
-    padding-left: 128px;
-    padding-right: 128px;
+    padding-left: 224px;
+    padding-right: 224px;
+    padding-bottom: 128px;
 }
 
 
 /** Header & Hero **/
 
-.container-hero,
-.footer {
-    background: #1f2937;
+.container-hero {
+    padding-top: 20px;
 }
 
 .header {
@@ -40,8 +39,7 @@ button {
     justify-content: space-between;
     align-items: center;
     font-size: 24px;
-    padding-top: 24px;
-    padding-bottom: 64px;
+    margin-bottom: 128px;
 }
 
 .header ul {
@@ -66,10 +64,6 @@ button {
 
 .hero {
     display: flex;
-    align-items: flex-end;
-    padding-top: 64px;
-    padding-bottom: 64px;
-    gap: 32px;
 }
 
 .hero .main {
@@ -80,13 +74,13 @@ button {
 .hero .content {
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    justify-content: space-between;
 }
 
 .hero img,
 .hero .content {
-    flex: 1 1 700px;
-    height: 300px;
+    flex: 1 1 750px;
+    height: 250px;
     border-radius: 5%;
 }
 
@@ -97,7 +91,15 @@ button {
 
 /** Information **/
 
-.container-info .header-info {
+.container-info {
+    padding-top: 48px;    
+}
+
+.header-info {
+    margin-bottom: 48px;
+}
+
+.header-info {
     font-size: 36px;
     font-weight: 900;
     color: #1f2937;
@@ -106,25 +108,71 @@ button {
 
 .container-cards {
     display: flex;
-    gap: 24px;
+    justify-content: space-evenly;
 }
 
 .card {
     display: flex;
     flex-direction: column;
     align-items: center;
+    gap: 12px;
 }
 
 .card .item {
-    border: 4px solid #3882F6;
+    border: 5px solid #3882F6;
     border-radius: 10%;
-    width: 200px;
-    height: 200px;
+    height: 180px;
+}
+
+.card,
+.card .item {
+    width: 180px;
 }
 
 .card .item-desc {
+    color: rgb(98, 98, 98);
+    font-size: 18px;
     text-align: center;
 }
+
+/** Quote **/
+
+.container-quote {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 128px;
+    background: #E5E7EB;
+}
+
+.container-quote .quote-content {
+    width: 1000px;
+}
+
+.container-quote .quote {
+    font-size: 36px;
+    font-weight: 300;
+    color: #1f2937;
+    font-style: italic;
+}
+
+.container-quote .quote-author {
+    text-align: right;
+    font-weight: bold;
+    padding-right: 48px; 
+}
+
+
+/** Footer **/
+
+/** Hero & Footer **/
+
+.container-hero,
+.footer {
+    background: #1f2937;
+}
+
 
 /* * {
     border: 2px solid red;
